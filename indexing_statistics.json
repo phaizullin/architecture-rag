@@ -1,0 +1,24 @@
+{
+  "documents_processed": 12,
+  "chunks_created": 20,
+  "embeddings_generated": 20,
+  "start_time": 1759875699.9085653,
+  "model_load_time": 3.7573764324188232,
+  "embedding_time": 1.0618846416473389,
+  "total_time": 1.1601080894470215,
+  "model_info": {
+    "name": "all-MiniLM-L6-v2",
+    "embedding_dimension": 384
+  },
+  "configuration": {
+    "chunk_size_words": 300,
+    "chunk_overlap_words": 50,
+    "knowledge_base_dir": "../knowledge_base",
+    "faiss_index_path": "../faiss_index"
+  },
+  "files_created": {
+    "faiss_index": "../faiss_index/cosmic_flux.index",
+    "metadata": "../faiss_index/chunks_metadata.pkl",
+    "embeddings": "../faiss_index/embeddings.npy"
+  }
+}
